@@ -1,20 +1,20 @@
 {
-  "name": "edfio",
-  "package": "edfio",
-  "version": "1.0.0",
-  "title": "مكتبة edfio — مكتبة edfio للغة APL للغة APL",
-  "description": "مكتبة edfio للغة APL. كلمات عربية للغة APL تلف حزمة edfio.",
-  "entry": "edfio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "edfio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "edfio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-edfio"
+ "name": "edfio",
+ "package": "edfio",
+ "version": "1.0.0",
+ "title": "مكتبة edfio للغة APL",
+ "description": "مكتبة edfio للغة APL. كلمات عربية للغة APL تلف حزمة edfio.",
+ "entry": "edfio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "edfio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "edfio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-edfio"
 }
